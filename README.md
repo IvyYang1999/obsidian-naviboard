@@ -98,6 +98,10 @@ checks that both canvases keep the same capabilities.
 
 Design constraints live in [DESIGN.md](DESIGN.md).
 
+## Support
+
+Ask questions or share feedback in the [NaviBoard Discord community](https://discord.gg/YSRSF3RAGU).
+
 ## License
 
 MIT
