@@ -59,5 +59,7 @@ export class WebDeskSettingTab extends PluginSettingTab {
             await this.plugin.saveSettings();
           }),
       );
+
+    containerEl.createEl("p").createEl("a", { text: "Discord 社区", href: "https://discord.gg/YSRSF3RAGU" });
   }
 }

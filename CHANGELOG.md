@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+Open the product’s Discord community from the plugin settings.
+
 ## 0.2.1 — 2026-09-12
 
 ### Improved
