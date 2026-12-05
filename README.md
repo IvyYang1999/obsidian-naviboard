@@ -100,7 +100,7 @@ Design constraints live in [DESIGN.md](DESIGN.md).
 
 ## Support
 
-Ask questions or share feedback in the [NaviBoard Discord community](https://discord.gg/YSRSF3RAGU).
+Ask questions or share feedback in the [NaviBoard Discord community](https://discord.gg/YSRSF3RAGU) or [Telegram group](https://t.me/+BJgRim0dDUgwZjFl).
 
 ## License
 

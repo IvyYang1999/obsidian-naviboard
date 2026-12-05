@@ -60,6 +60,9 @@ export class WebDeskSettingTab extends PluginSettingTab {
           }),
       );
 
-    containerEl.createEl("p").createEl("a", { text: "Discord 社区", href: "https://discord.gg/YSRSF3RAGU" });
+    const communities = containerEl.createEl("p");
+    communities.createEl("a", { text: "Discord 社区", href: "https://discord.gg/YSRSF3RAGU" });
+    communities.appendText(" · ");
+    communities.createEl("a", { text: "Telegram", href: "https://t.me/+BJgRim0dDUgwZjFl" });
   }
 }
